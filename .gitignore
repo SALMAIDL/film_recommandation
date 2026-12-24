@@ -1,0 +1,29 @@
+# Donnees
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Modeles et MLflow
+*.pt
+*.h5
+mlruns/
+
+# Secrets
+.env
+
+# Systeme
+.DS_Store
+.vscode/
+.idea/
