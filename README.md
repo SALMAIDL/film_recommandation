@@ -10,26 +10,6 @@ Système de recommandation de films qui combine le Deep Learning (Neural Collabo
 
 
 
-\## Équipe
-
-
-
-| Membre | Rôle |
-
-|---|---|
-
-| Nom 1 | Chef de projet / Big Data |
-
-| Nom 2 | Ingénierie des connaissances |
-
-| Nom 3 | Deep Learning |
-
-| Nom 4 | Développement Web (JavaScript) |
-
-| Nom 5 | DevOps / MLOps |
-
-
-
 \## Domaine et données
 
 
