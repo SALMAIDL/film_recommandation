@@ -27,3 +27,4 @@ mlruns/
 .DS_Store
 .vscode/
 .idea/
+!data/download_data.bat
