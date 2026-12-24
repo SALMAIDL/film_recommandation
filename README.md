@@ -87,5 +87,5 @@ film\_recommandation/
 
 
 
-À compléter (Partie 5 : environnement Docker).
+
 
